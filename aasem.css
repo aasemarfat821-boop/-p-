@@ -1,0 +1,28 @@
+body{background-color: rgb(2, 35, 101);}
+#adres{
+    text-align: center;
+    color: aliceblue;
+}
+#adres2{
+    margin-left:.5cm ;
+    color:azure;
+}
+#vid2{
+    margin-left: .5cm;
+    cursor:pointer
+}
+#vid1{
+    cursor:pointer
+}
+.dark{
+        margin-left: 90%;
+        font-size: 20px;
+        background-color: azure;
+        border-radius: .4cm;
+}
+.wit{
+    margin-left: 90%;
+        font-size: 20px;
+        background-color: azure;
+        border-radius: .4cm;
+}
